@@ -1,5 +1,4 @@
-##To Do
-###Software
+##Software
 4. create a new branch to start the migration to the teensy 3.1
 5. change all types to match standard c++
 6. change all types to be better used (i.e. byte to int or even long)
@@ -12,7 +11,7 @@
 <br>~~issue a pull request and merge the multi-file branch code into the main branch~~
 
 
-###Hardware
+##Hardware
 1. fix the losi xxx bumper
 2. map out the teensy pins for each function
 3. attach the magnets and hall effect sensor in the appropriate locations
