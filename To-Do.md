@@ -27,6 +27,8 @@
 - reincorporate braking/deceleration into the system
 - modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
 <br><br>
+________
+<br>
 - [x] fix menu system there were a few menus items that didn't function correctly (or were repeated). either way, just verify that all of the menu system works correctly. -> this seems to be functioning correctly on the teensy. i declare this issue closed unless it starts popping up again.
 - [x] change the code to 0 out the accumulator to ensure that the angle is 0 at the start of the run
 - [x] verify that the code runs correctly on the car (verify my multi-file modifications)
@@ -49,5 +51,6 @@
 - replace losi tires
 - tune losi suspension system
 <br><br>
+---
 - [x] integrate bluetooth into the car
 - [x] reprogram radio button 3 for additional switch positions. we are only going to be using the 3 position switche... manual -> automatic -> hold to set waypoint -> toggle quickly 3x over 1 sec to reset
