@@ -4,6 +4,7 @@
   - i added in code for setting waypoints, but this needs to be debugged
 - add a second serial line to the code that is for the bluetooth (added, but not yet debugged)
   - it could/should mirror the hardwired serial out
+- incorporate RESET function into code
 - incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location)
 - re-add "memory available" code
 - test and debug each of the following areas of the code
@@ -16,19 +17,19 @@
   - interrupt and hall effect sensor are working correctly and not missing any count
   - serial line 1 is printing correctly
   - serial bluetooth is echoing serial line 1
-- incorporate RESET function into code
+  - verify that the RESET command functions that way we want it to
 - clean up/remove/limit variable scope to individual files (mostly done, but more work can be done on this)
 - change all types to be better used (i.e. byte to int or even long)
 - confirm that each of the libraries is functioning correctly
 - incorporate the laser line into the code (i.e. turn on, off, enabled by radio or by the android)
 - incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
+- reincorporate braking/deceleration into the system
 - reincorporate cross track error
   - generate optimal splines for the car's path, possibly prior to starting the race
-- reincorporate braking/deceleration into the system
 - modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
-<br><br>
-________
-<br>
+
+---
+
 - [x] fix menu system there were a few menus items that didn't function correctly (or were repeated). either way, just verify that all of the menu system works correctly. -> this seems to be functioning correctly on the teensy. i declare this issue closed unless it starts popping up again.
 - [x] change the code to 0 out the accumulator to ensure that the angle is 0 at the start of the run
 - [x] verify that the code runs correctly on the car (verify my multi-file modifications)
@@ -50,7 +51,8 @@ ________
 - add a digital servo to car
 - replace losi tires
 - tune losi suspension system
-<br><br>
+
 ---
+
 - [x] integrate bluetooth into the car
 - [x] reprogram radio button 3 for additional switch positions. we are only going to be using the 3 position switche... manual -> automatic -> hold to set waypoint -> toggle quickly 3x over 1 sec to reset
