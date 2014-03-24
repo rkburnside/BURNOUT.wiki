@@ -5,7 +5,7 @@
 - add a second serial line to the code that is for the bluetooth (added, but not yet debugged)
   - it could/should mirror the hardwired serial out
 - incorporate RESET function into code
-- incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location)
+- incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location) see this explanation for the TOGGLE http://arduino.cc/en/Reference/Constants
 - re-add "memory available" code
 - test and debug each of the following areas of the code
   - gyroscope
