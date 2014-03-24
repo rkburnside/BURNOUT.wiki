@@ -1,12 +1,14 @@
 ##Software
 - change all types to be better used (i.e. byte to int or even long)
-- clean up/remove/limit variable scope to individual files
+- clean up/remove/limit variable scope to individual files (mostly done, but more work can be done on this)
 - confirm that each of the libraries is functioning correctly
 - re-add "memory available" code
-- develop code to monitor the radio status on the pro-mini
-- add a second serial line to the code that is for the bluetooth
+- develop code to monitor the radio status on the pro-mini (mostly complete, but more debugging can be done)
+  - i added in code for setting waypoints, but this needs to be debugged
+- debug manually setting of waypoints in the main code
+- add a second serial line to the code that is for the bluetooth (added, but not yet debugged)
   - it could/should mirror the hardwired serial out
-- incorporate start switch into the car for the competition
+- incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location)
 - incorporate the laser line into the code (i.e. turn on, off, enabled by radio or by the android)
 - incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
 - reincorporate cross track error
@@ -23,10 +25,9 @@
 
 
 ##Hardware
-- map out the teensy pins for each function
+- map out the teensy pins for each function (remaining pin is for the laser line)
 - attach the magnets and hall effect sensor in the appropriate locations
 - integrate teensy into car
-- integrate bluetooth into the car
 - incorporate new radio status monitoring system into the car
 - reprogram radio button 3 for additional switch positions
 - incorporate start switch into the car for the competition
@@ -39,3 +40,4 @@
 - add a digital servo to car
 - replace losi tires
 - tune losi suspension system
+- [x] integrate bluetooth into the car
