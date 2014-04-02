@@ -1,3 +1,14 @@
+solder in the toggle switch
+solder in the toggle pin header
+solder in 4.7khz pull up resistors
+set the internal pull up for the toggle switch
+
+relocate hall effect sensor
+redo the magnets
+velcro on the board
+check the gyro to see if its working any better
+
+
 ##Software
 - make the reset function interrupt driven. this will require 1 additional pin from the pro mini to the teensy. the pro mini will need additional code to send the reset signal. the teensy will need additional code (with an interrupt) to trigger the software reset
 - incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location) see this explanation for the TOGGLE http://arduino.cc/en/Reference/Constants
