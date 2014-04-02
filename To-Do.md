@@ -1,14 +1,22 @@
 ##Software
-- have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and its ready to run
+- have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and it's ready to run. this will provide enough time to open the serial port after the upload is completed.
 - check the gyro to see if its working any better
   - recalibrate the gyro and try to increase performance
   - recalibrate the gyro z axis offset
+- fully incorporate the NULL_FF number into the code (or verify that i did it correctly...i think i did)
 - replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
 - debug the teensy start switch and figure out why it is not working correctly. I'll probably just need to create a new sketch to debug it. should take ~15 minutes.
 - add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
-- confirm that each of the libraries is functioning correctly
+- create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
+  - gyro read FIFO
+  - hall effect interrupt
+  - gyro calculations
+  - navigation routine
+  - add any others that may be questionable
 - re-add "memory available" code
-- incorporate the laser line into the code (i.e. turn on, off, enabled by radio or by the android)
+- confirm that each of the libraries is functioning correctly
+- incorporate the laser line into the code (i.e. turn on, off, enabled by radio or by the android). maybe we should set mode "AUX" on the radio to turn on the laser line.
+- work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
 - incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
 - reincorporate braking/deceleration into the system
 - reincorporate cross track error
@@ -48,7 +56,7 @@
 - [x] create a new branch to start the migration to the teensy 3.1
 
 ##Hardware
-- fix losi bumper
+- fix losi bumper. consider purchasing replacement losi piece.
 - hot glue the gryo lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
 - velcro on the board to the battery holder bar
 - attach the magnets and hall effect sensor in the appropriate locations
