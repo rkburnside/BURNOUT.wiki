@@ -61,7 +61,7 @@
 - velcro on the board to the battery holder bar
 - attach the magnets and hall effect sensor in the appropriate locations
 - integrate the teensy pins for each function
-  - laser line (pins 11, 12, 14, 15 look good)
+  - laser line (pins 11, 12, 14, 15 look good). 2-100ohm and 1-10ohm resistors in parallel from 5V will provide 3V to the laser (laser specs: 3V @ .25mA)
   - [x] pro mini to teensy reset
   - [x] start toggle switch
 - integrate laser line for the car
