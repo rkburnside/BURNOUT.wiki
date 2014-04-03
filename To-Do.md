@@ -1,10 +1,10 @@
 ##Software
 - have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and it's ready to run. this will provide enough time to open the serial port after the upload is completed.
+- replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
 - check the gyro to see if its working any better
   - recalibrate the gyro and try to increase performance
   - recalibrate the gyro z axis offset
 - fully incorporate the NULL_FF number into the code (or verify that i did it correctly...i think i did)
-- replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
 - debug the teensy start switch and figure out why it is not working correctly. I'll probably just need to create a new sketch to debug it. should take ~15 minutes.
 - add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
 - create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
@@ -56,24 +56,26 @@
 - [x] create a new branch to start the migration to the teensy 3.1
 
 ##Hardware
-- fix losi bumper. consider purchasing replacement losi piece.
 - hot glue the gryo lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
-- velcro on the board to the battery holder bar
 - attach the magnets and hall effect sensor in the appropriate locations
+- remove magnets from tire and reuse on the silver colored slipper clutch
 - integrate the teensy pins for each function
   - laser line (pins 11, 12, 14, 15 look good). 2-100ohm and 1-10ohm resistors in parallel from 5V will provide 3V to the laser (laser specs: 3V @ .25mA)
   - [x] pro mini to teensy reset
   - [x] start toggle switch
 - integrate laser line for the car
+- tune losi suspension system
+- consider purchasing replacement losi bumper attachment piece(s)
 - determine tire calibration and how to incorporate it into the calibration routines and menu system  
   - Have the car drive a straight path and then stop and determine the ratio of how much distance changes with speed  
   - Take photos of wheel with the go pro as the car is driving by
 - add a digital servo to car
 - replace losi tires
-- tune losi suspension system
 
 ----
 
+- [x] velcro on the board to the battery holder bar
+- [x] fix losi bumper
 - [x] integrate teensy into car
 - [x] integrate radio/MCU switch into car
 - [x] incorporate new radio status monitoring system into the car
