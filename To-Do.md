@@ -1,6 +1,7 @@
 ##Software
 - have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and it's ready to run. this will provide enough time to open the serial port after the upload is completed.
 - replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
+- flush gyro before starting the race
 - check the gyro to see if its working any better
   - recalibrate the gyro and try to increase performance
   - recalibrate the gyro z axis offset
