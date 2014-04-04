@@ -1,7 +1,4 @@
 ##Software
-- have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and it's ready to run. this will provide enough time to open the serial port after the upload is completed.
-- replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
-- flush gyro before starting the race
 - check the gyro to see if its working any better
   - recalibrate the gyro and try to increase performance
   - recalibrate the gyro z axis offset
@@ -26,6 +23,9 @@
 
 ----
 
+- [x] have the on board LED toggle on/off for ~3 seconds to indicated that the code has been uploaded and it's ready to run. this will provide enough time to open the serial port after the upload is completed.
+- [x] replace pro-mini and teensy on board LED declaration to: LED_BUILTIN
+- [x] flush gyro before starting the race
 - [x] incorporate start switch into the car for the competition (pin added to setup file, but not yet tested. the switch should now work as a toggle instead of just setting it to 1 location) see this explanation for the TOGGLE http://arduino.cc/en/Reference/Constants
 - [x] make the reset function interrupt driven. this will require 1 additional pin from the pro mini to the teensy. the pro mini will need additional code to send the reset signal. the teensy will need additional code (with an interrupt) to trigger the software reset
 - [x] test and debug each of the following areas of the code
