@@ -59,7 +59,6 @@
 - [x] create a new branch to start the migration to the teensy 3.1
 
 ##Hardware
-- hot glue the gryo lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
 - attach the magnets and hall effect sensor in the appropriate locations
 - remove magnets from tire and reuse on the silver colored slipper clutch
 - integrate the teensy pins for each function
@@ -77,6 +76,7 @@
 
 ----
 
+- [x] hot glue the gyro lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
 - [x] velcro on the board to the battery holder bar
 - [x] fix losi bumper
 - [x] integrate teensy into car
