@@ -1,10 +1,7 @@
 ##Software
-- check the gyro to see if its working any better
-  - recalibrate the gyro and try to increase performance
-  - recalibrate the gyro z axis offset
-- fully incorporate the NULL_FF number into the code (or verify that i did it correctly...i think i did)
+- recalibrate the gyro: axises offset, full circular calibration
+- debug the start up routine. it jumps around, doesn't stay stationary, etc.
 - debug the laser code and functions and make sure it is working correctly
-- debug the teensy start switch and figure out why it is not working correctly.
 - add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
 - create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
   - gyro read FIFO
@@ -22,6 +19,9 @@
 
 ----
 
+- [x] debug the teensy start switch
+- [x] fully incorporate the NULL_FF number into the code (or verify that i did it correctly...i think i did)
+- [x] check the gyro to see if its working any better
 - [x] incorporate the laser line into the code (i.e. turn on, off, enabled by radio or by the android). maybe we should set mode "AUX" on the radio to turn on the laser line.
 - [x] re-add "memory available" code. this is unnecessary since the teensy is significantly more powerful than the arduino (memory and processing power). i did try to incorporate it, but i kept getting compiler errors and gave up since it is not really needed.
 - [x] added several functions to debug the mode and start switch. I'll probably just need to create a new sketch to debug it. should take ~15 minutes.
