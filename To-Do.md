@@ -59,8 +59,7 @@
 - [x] create a new branch to start the migration to the teensy 3.1
 
 ##Hardware
-- attach the magnets and hall effect sensor in the appropriate locations
-- remove magnets from tire and reuse on the silver colored slipper clutch
+- verify that the hall effect sensor is working correctly (by navigating at high and low speeds)
 - integrate the teensy pins for each function
   - laser line (pins 11, 12, 14, 15 look good). 2-100ohm and 1-10ohm resistors in parallel from 5V will provide 3V to the laser (laser specs: 3V @ .25mA)
   - [x] pro mini to teensy reset
@@ -76,6 +75,8 @@
 
 ----
 
+- [x] attach the magnets and hall effect sensor in the appropriate locations
+- [x] remove magnets from tire and reuse on the silver colored slipper clutch
 - [x] hot glue the gyro lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
 - [x] velcro on the board to the battery holder bar
 - [x] fix losi bumper
