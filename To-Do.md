@@ -1,4 +1,5 @@
 ##Software
+- review the fail_safe / avc code interaction. i think that it is causing the navigation to fail.
 - recalibrate the gyro: axises offset, full circular calibration
 - debug the start up routine. it jumps around, doesn't stay stationary, etc.
 - debug the laser code and functions and make sure it is working correctly
