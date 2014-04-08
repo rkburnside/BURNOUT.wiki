@@ -1,5 +1,6 @@
 ##Software
-- review the fail_safe / avc code interaction. i think that it is causing the navigation to fail.
+- work on the navigation routine and get it working!
+- debug the gyro angle. the gyro_start code produces an angle in degrees with a sign. the GYRO.cpp code was in radians AND was positive. FIX THIS!!! (i think that it is causing the navigation to fail.)
 - recalibrate the gyro: axises offset, full circular calibration
 - debug the start up routine. it jumps around, doesn't stay stationary, etc.
 - debug the laser code and functions and make sure it is working correctly
@@ -20,6 +21,7 @@
 
 ----
 
+- [x] how does the fail_safe / RX react when the TX is turned off??? the RX will continue relaying the same signal it received prior to the TX being turned off
 - [x] debug the teensy start switch
 - [x] fully incorporate the NULL_FF number into the code (or verify that i did it correctly...i think i did)
 - [x] check the gyro to see if its working any better
