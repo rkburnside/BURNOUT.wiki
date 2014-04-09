@@ -1,4 +1,7 @@
 ##Software
+- add if(Serial2.available() > 0) to the test functions so they may be exited using the bluetooth serial
+- add the capability to access the MCU using either the bluetooth or the microUSB connection. Add a #define BLUETOOTH or something similar to replace "Serial." or "Serial2."
+- move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
 - work on the navigation routine and get it working!
 - debug the gyro angle. the gyro_start code produces an angle in degrees with a sign. the GYRO.cpp code was in radians AND was positive. FIX THIS!!! (i think that it is causing the navigation to fail.)
 - recalibrate the gyro: axises offset, full circular calibration
