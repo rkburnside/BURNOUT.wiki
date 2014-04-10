@@ -6,11 +6,12 @@ code is as follows:
 
 ```
 // wait until twi is ready, become master receiver
-    while(TWI_READY != twi_state){
-        continue;
-    }
+while(TWI_READY != twi_state){
+    continue;
+}
 
-    twi_state = TWI_MRX;
-    // reset error state (0xFF.. no error occured)
-    twi_error = 0xFF;
+twi_state = TWI_MRX;
+
+// reset error state (0xFF.. no error occured)
+twi_error = 0xFF;
 ```
