@@ -1,12 +1,7 @@
 ##Software
-- work on the navigation routine and get it working!
-  1. simply make the car drive at a slow speed and just watch navigation.
-  2. if this isn't working, hardwire the ESC to be full manual control
-- recalibrate the gyro: axises offset, full circular calibration
 - add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
-- debug the start up routine. it jumps around, doesn't stay stationary, etc.
-- debug the laser code and functions and make sure it is working correctly
 - confirm that each of the libraries is functioning correctly
+- debug the laser code and functions and make sure it is working correctly
 - add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
 - create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
   - gyro read FIFO
@@ -24,6 +19,11 @@
 
 ----
 
+- [x] work on the navigation routine and get it working!
+  1. [x] simply make the car drive at a slow speed and just watch navigation.
+  2. [x] if this isn't working, hardwire the ESC to be full manual control
+- [x] recalibrate the gyro: axises offset, full circular calibration
+- [x] debug the start up routine. it jumps around, doesn't stay stationary, etc.
 - [x] this isn't necessary. add if(Serial2.available() > 0) to the test functions so they may be exited using the bluetooth serial
 - [x] complete. (i actually haven't debugged this, but it does compile correctly and i believe it will work just fine as is.) add the capability to access the MCU using either the bluetooth or the microUSB connection. Add a #define BLUETOOTH or something similar to replace "Serial." or "Serial2."
 - [x] debug the gyro angle. the gyro_start code produces an angle in degrees with a sign. the GYRO.cpp code was in radians AND was positive. FIX THIS!!! (this is NOT causing the navigation to fail.)
