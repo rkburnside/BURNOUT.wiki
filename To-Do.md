@@ -1,4 +1,6 @@
 ##Software
+- add routine to fail_safe to ensure that the FIRST is always MANUAL until the signal changes. Use 5x samples.
+- add routine to AVC so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
 - add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
 - confirm that each of the libraries is functioning correctly
 - debug the laser code and functions and make sure it is working correctly
