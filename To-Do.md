@@ -1,23 +1,24 @@
 ##Software
-- add routine to fail_safe to ensure that the FIRST is always MANUAL until the signal changes. Use 5x samples.
-- add routine to AVC so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
-- add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
-- confirm that each of the libraries is functioning correctly
-- debug the laser code and functions and make sure it is working correctly
-- add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
-- create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
+- FAIL_SAFE: add routine to ensure the switch state is stable before changing the switch state pins. Use 5x samples.
+- FAIL_SAFE: add routine to ensure that the car is always in MANUAL mode at start up until the signal changes.
+- AVC: add routine so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
+- AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
+- AVC: confirm that each of the libraries is functioning correctly
+- AVC: debug the laser code and functions and make sure it is working correctly
+- AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
+- AVC: create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
   - gyro read FIFO
   - hall effect interrupt
   - gyro calculations
   - navigation routine
   - add any others that may be questionable
-- move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
-- work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
-- incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
-- reincorporate braking/deceleration into the system
-- reincorporate cross track error
+- AVC: move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
+- AVC: work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
+- AVC: incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
+- AVC: reincorporate braking/deceleration into the system
+- AVC: reincorporate cross track error
   - generate optimal splines for the car's path, possibly prior to starting the race
-- modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
+- AVC: modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
 
 ----
 
