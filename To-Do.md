@@ -1,7 +1,7 @@
 ##Software
 - AVC or FAIL_SAFE: why is the car kicking on when set to AUTOMATIC? This is BAD!!!
-- AVC: Add led to start up routine to insisted that the car is ready to run
-- AVC: add routine so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
+- AVC: add flag that indicates if the gyro has been saturated
+- AVC: Add led to start up routine to indicate that the car is ready to run
 - AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
 - AVC: confirm that each of the libraries is functioning correctly
 - AVC: debug the laser code and functions and make sure it is working correctly
@@ -22,6 +22,7 @@
 
 ----
 
+- [x] AVC: add routine so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
 - [x] FAIL_SAFE: add routine to ensure the switch state is stable before changing the switch state pins. Use 5x samples.
 - [x] FAIL_SAFE: add routine to ensure that the car is always in MANUAL mode at start up until the signal changes.
 - [x] FAIL_SAFE: SEE THE WIKI PAGE "How the RX channel 3 reacts to TX signals" FOR A COMPLETE DESCRIPTION. learn and document excatly how the rx ch3 works with the following conditions:
