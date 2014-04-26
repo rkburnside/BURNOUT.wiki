@@ -1,4 +1,5 @@
 ##Software
+- AVC or FAIL_SAFE: why is the car kicking on when set to AUTOMATIC? This is BAD!!!
 - AVC: Add led to start up routine to insisted that the car is ready to run
 - AVC: add routine so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
 - AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
