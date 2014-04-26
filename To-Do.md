@@ -1,4 +1,12 @@
 ##Software
+- learn and document excatly how the rx ch3 works with the following conditions:
+  1. turn on rx and tx. what signal is received when the tx is offed? does it change? how quickly?
+  2. turn on rx and tx. set tx to a known channel setting. off the tx. off the rx. on the rx. what is the new signal? did it change or default to something? repeat this for ALL of the ch3 settings.
+  3. add a timer and verify that all the rx outputs are being received by the arduino. this is to learn if all of the signals are being output and if the port is working quickly enough.
+  4. turn on the rx and tx. switch the tx ch3 to other settings. how quickly does the signal change? how many steps are there between 1000us and 2000us? does it differ between with 1000us to 1500us or 1250us?
+  5. use the information above to create/correct the following routines:
+    1. stable signal received
+    1. hold at the beginning of the sketch to ensure that the tx is on manual (or a known state)
 - FAIL_SAFE: add routine to ensure the switch state is stable before changing the switch state pins. Use 5x samples.
 - FAIL_SAFE: add routine to ensure that the car is always in MANUAL mode at start up until the signal changes.
 - AVC: Add led to start up routine to insisted that the car is ready to run
