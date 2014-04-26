@@ -1,6 +1,7 @@
 ##Software
 - AVC or FAIL_SAFE: why is the car kicking on when set to AUTOMATIC? This is BAD!!!
 - AVC: add flag that indicates if the gyro has been saturated
+- AVC: add serial input and output for everything for both the bluetooth and USB
 - AVC: Add led to start up routine to indicate that the car is ready to run
 - AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
 - AVC: confirm that each of the libraries is functioning correctly
