@@ -2,7 +2,7 @@
 - verify that the car hits EVERY waypoint at all speeds
 - test the affects of the car being lined up incorrectly by 0, 1, 2, 3, 4, 5, and 10 degrees
 - verify that the cross track error routine is working correctly
-- quantify the number of clicks to the number to a distance so that we can alter the course as needed on the race day.
+- quantify the number of clicks to a distance so that we can alter the course as needed on the race day.
 - try black sharpie or a crayon or grease from a hamburger wrapper
 
 ##Software
