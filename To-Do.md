@@ -6,10 +6,11 @@
 - try black sharpie or a crayon or grease from a hamburger wrapper
 
 ##Software
-- AVC: Add leds to start up routine to indicate that the car is ready to run
+- AVC: create routine for viewing and modifying vehicle speeds on the go. create speed profiles that may be easily used.
 - AVC: reincorporate braking/deceleration into the system
 - AVC: reincorporate cross track error
   - generate optimal splines for the car's path, possibly prior to starting the race
+- AVC: Add leds to start up routine to indicate that the car is ready to run
 - AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
 - AVC: move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
 - AVC: work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
