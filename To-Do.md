@@ -1,28 +1,44 @@
+##Testing
+- verify that the car hits EVERY waypoint at all speeds
+- test the affects of the car being lined up incorrectly by 0, 1, 2, 3, 4, 5, and 10 degrees
+- verify that the cross track error routine is working correctly
+- quantify the number of clicks to the number to a distance so that we can alter the course as needed on the race day.
+- try black sharpie or a crayon or grease from a hamburger wrapper
+
 ##Software
-- AVC or FAIL_SAFE: why is the car kicking on when set to AUTOMATIC? This is BAD!!!
-- AVC: add flag that indicates if the gyro has been saturated
-- AVC: add serial input and output for everything for both the bluetooth and USB
-- AVC: Add led to start up routine to indicate that the car is ready to run
-- AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
-- AVC: confirm that each of the libraries is functioning correctly
-- AVC: debug the laser code and functions and make sure it is working correctly
-- AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
-- AVC: create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
-  - gyro read FIFO
-  - hall effect interrupt
-  - gyro calculations
-  - navigation routine
-  - add any others that may be questionable
-- AVC: move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
-- AVC: work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
-- AVC: incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
+- AVC: Add leds to start up routine to indicate that the car is ready to run
 - AVC: reincorporate braking/deceleration into the system
 - AVC: reincorporate cross track error
   - generate optimal splines for the car's path, possibly prior to starting the race
+- AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
+- AVC: move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
+- AVC: work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
+- AVC: incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
 - AVC: modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
+
+##Hardware
+- tune losi suspension system
+- consider purchasing replacement losi bumper attachment piece(s)
+- determine tire calibration and how to incorporate it into the calibration routines and menu system  
+  - Have the car drive a straight path and then stop and determine the ratio of how much distance changes with speed  
+  - Take photos of wheel with the go pro as the car is driving by
+- add a digital servo to car
+- replace losi tires
 
 ----
 
+- [x] AVC: confirm that each of the libraries is functioning correctly
+- [x] AVC: remove laser from the code since it is obviously not needed.
+- [x] AVC: create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
+  - [x] gyro read FIFO
+  - [x] hall effect interrupt
+  - [x] gyro calculations
+  - [x] navigation routine
+  - [x] add any others that may be questionable
+- [x] AVC or FAIL_SAFE: why is the car kicking on when set to AUTOMATIC? This is BAD!!!
+- [x] AVC: add flag that indicates if the gyro has been saturated
+- [x] AVC: add serial input and output for everything for both the bluetooth and USB
+- [x] AVC: add a timeout routine or something similar to reset the i2c connection and hopefully get it working. (if all else fails, add a transistor and header pin to do a full reboot of the gyro)
 - [x] AVC: add routine so that AUTOMATIC goes to the race setup and WP_MODE goes to wp_setup routine
 - [x] FAIL_SAFE: add routine to ensure the switch state is stable before changing the switch state pins. Use 5x samples.
 - [x] FAIL_SAFE: add routine to ensure that the car is always in MANUAL mode at start up until the signal changes.
@@ -82,24 +98,12 @@
 - [x] verify that the code runs correctly on the car (verify my multi-file modifications)
 - [x] issue a pull request and merge the multi-file branch code into the main branch
 - [x] create a new branch to start the migration to the teensy 3.1
-
-##Hardware
-- verify that the hall effect sensor is working correctly (by navigating at high and low speeds)
-- integrate the teensy pins for each function
-  - laser line (pins 11, 12, 14, 15 look good). 2-100ohm and 1-10ohm resistors in parallel from 5V will provide 3V to the laser (laser specs: 3V @ .25mA)
+- [x] verify that the hall effect sensor is working correctly (by navigating at high and low speeds)
+- [x] integrate the teensy pins for each function
+  - [x] laser won't be used now. laser line (pins 11, 12, 14, 15 look good). 2-100ohm and 1-10ohm resistors in parallel from 5V will provide 3V to the laser (laser specs: 3V @ .25mA)
   - [x] pro mini to teensy reset
   - [x] start toggle switch
-- integrate laser line for the car
-- tune losi suspension system
-- consider purchasing replacement losi bumper attachment piece(s)
-- determine tire calibration and how to incorporate it into the calibration routines and menu system  
-  - Have the car drive a straight path and then stop and determine the ratio of how much distance changes with speed  
-  - Take photos of wheel with the go pro as the car is driving by
-- add a digital servo to car
-- replace losi tires
-
-----
-
+- [x] laser won't be used. integrate laser line for the car
 - [x] attach the magnets and hall effect sensor in the appropriate locations
 - [x] remove magnets from tire and reuse on the silver colored slipper clutch
 - [x] hot glue the gyro lines in place (or use the other gyro I have to secure the lines and keep them from vibrating (check the gyro wandering after complete)
