@@ -2,14 +2,13 @@
 - verify that the car hits EVERY waypoint at all speeds
 - test the affects of the car being lined up incorrectly by 0, 1, 2, 3, 4, 5, and 10 degrees
 - verify that the cross track error routine is working correctly
+- reincorporate braking/deceleration into the system. try out different braking speeds. get it working!
 - quantify the number of clicks to a distance so that we can alter the course as needed on the race day.
 - try black sharpie or a crayon or grease from a hamburger wrapper
 
 ##Software
 - AVC: create routine for viewing and modifying vehicle speeds on the go. create speed profiles that may be easily used.
 - AVC: reincorporate braking/deceleration into the system
-- AVC: reincorporate cross track error
-  - generate optimal splines for the car's path, possibly prior to starting the race
 - AVC: Add leds to start up routine to indicate that the car is ready to run
 - AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
 - AVC: move the serial menu system to an android python based system. map out which functions will be needed, maybe use buttons, etc (first set would be moving the printed menu to python, then move the waypoint editing to python, and so forth)
@@ -28,6 +27,8 @@
 
 ----
 
+- [x] AVC: reincorporate cross track error
+  - [x] generate optimal splines for the car's path, possibly prior to starting the race
 - [x] AVC: confirm that each of the libraries is functioning correctly
 - [x] AVC: remove laser from the code since it is obviously not needed.
 - [x] AVC: create a time print routine. determine read/write/calc times for nearly every step of the MCU process. RECORD THE RESULTS!!! (this will verify that the 400khz mode is working for i2c communication)
