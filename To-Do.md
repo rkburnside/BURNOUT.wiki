@@ -8,6 +8,8 @@
 
 ##Software
 - AVC: create routine for viewing and modifying vehicle speeds on the go. create speed profiles that may be easily used.
+- change distance/navigation calculations to include a conversion factor, IPC (Inches Per Click) so that everything is in inches: x += IPC*sin(angle); y += IPC*cos(angle);
+  1. Convert acceptance radius and such to inches instead of clicks
 - AVC: reincorporate braking/deceleration into the system
 - AVC: Add leds to start up routine to indicate that the car is ready to run
 - AVC: add the modified "wire" library to the personal library folder. this will ensure that the 400khz wire mode is used at all times (verify that it is in fact working)
