@@ -1,4 +1,6 @@
 # To Do
+- create check list (digital or written) when creating waypoints and doing runs, testing, competition, etc.
+  - set the last waypoints after the finish line
 
 ##Testing
 - verify that the car hits EVERY waypoint at all speeds
