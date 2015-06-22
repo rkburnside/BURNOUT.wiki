@@ -2,6 +2,13 @@
 - create check list (digital or written) when creating waypoints and doing runs, testing, competition, etc.
   - set the last waypoints after the finish line
 
+##Repairs
+- purchase and replace losi chassi
+- reinforce losi chassis with metal bracket(s)
+- remove and replace beetle front shock tower
+- rebuild beetle bumper and add foam
+- consider replacing losi tires (probably not necessary)
+
 ##Testing
 - verify that the car hits EVERY waypoint at all speeds
 - test the affects of the car being lined up incorrectly by 0, 1, 2, 3, 4, 5, and 10 degrees
@@ -11,6 +18,7 @@
 - try black sharpie or a crayon or grease from a hamburger wrapper
 
 ##Software
+- merge code from nathan's fast turn bracket to main branch
 - AVC: create routine for viewing and modifying vehicle speeds on the go. create speed profiles that may be easily used.
 - change distance/navigation calculations to include a conversion factor, IPC (Inches Per Click) so that everything is in inches: x += IPC*sin(angle); y += IPC*cos(angle);
   1. Convert acceptance radius and such to inches instead of clicks
