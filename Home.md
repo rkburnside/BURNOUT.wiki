@@ -1,6 +1,19 @@
 # To Do
 - create check list (digital or written) when creating waypoints and doing runs, testing, competition, etc.
   - set the last waypoints after the finish line
+- create packing list for testing...
+  - thin board to line up tires EVERY time
+  - radio(s)
+  - additional batteries
+  - cars to be tested
+  - computer
+  - upload cable
+  - course markers to verify consistent runs
+  - hat
+  - sunscreen
+
+##Strategies
+- Wile E. Coyote must make it around every time...don't try the discombobulator, hoop, or jump...just make it around fast and without GPS
 
 ##Repairs
 - purchase and replace losi chassi
@@ -19,6 +32,9 @@
 
 ##Software
 - merge code from nathan's fast turn bracket to main branch
+- why isn't the beetle and/or losi accelerating quickly off the line
+- remove or greatly reduce the starting delay
+- get a better switch for the beetle (toggle, not plastic switch)
 - AVC: create routine for viewing and modifying vehicle speeds on the go. create speed profiles that may be easily used.
 - change distance/navigation calculations to include a conversion factor, IPC (Inches Per Click) so that everything is in inches: x += IPC*sin(angle); y += IPC*cos(angle);
   1. Convert acceptance radius and such to inches instead of clicks
@@ -29,8 +45,11 @@
 - AVC: work on getting the new i2c library to compile with the i2c_dev and mpu6050 librarys
 - AVC: incorporate vehicle speed (i.e. tire diameter) and how it affects distance traveled into the code
 - AVC: modify servo.h or another header file to use a digital servo to increase steering update rate digital servo
+- setup waypoint modification to the car through serial communication
+- enable speed profile modifications through serial communication (preferable through the PC)
 
 ##Hardware
+- install 3DR telemetry radios to get a full and real time measurements 
 - tune losi suspension system
 - consider purchasing replacement losi bumper attachment piece(s)
 - determine tire calibration and how to incorporate it into the calibration routines and menu system  
