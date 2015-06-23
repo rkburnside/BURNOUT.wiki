@@ -11,6 +11,8 @@
   - course markers to verify consistent runs
   - hat
   - sunscreen
+- make menu bypass automatic and hold the button down to select the menu
+- add buzzer to car to indicate modes rather than LEDs
 
 ##Strategies
 - Wile E. Coyote must make it around every time...don't try the discombobulator, hoop, or jump...just make it around fast and without GPS
